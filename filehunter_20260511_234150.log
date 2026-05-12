@@ -1,0 +1,14 @@
+[2026-05-11 23:41:50] --- FileHunter Session Start!! ---
+[2026-05-11 23:41:50] User: Lauren
+[2026-05-11 23:41:50] Target directory: test_evidence
+[2026-05-11 23:41:50] scanning directory: test_evidence
+[2026-05-11 23:41:50] MISMATCH FOUND: test_evidence/totally_a_doc.txt | Extension: .txt | Detected as: JPEG Image (expected .jpg)
+[2026-05-11 23:41:50] MISMATCH FOUND: test_evidence/photo_backup.jpg | Extension: .jpg | Detected as: GZIP Archive (expected .gz)
+[2026-05-11 23:41:50] MISMATCH FOUND: test_evidence/invoice.pdf | Extension: .pdf | Detected as: Windows Executable (expected .exe)
+[2026-05-11 23:41:50] MISMATCH FOUND: test_evidence/notes.docx | Extension: .docx | Detected as: PNG Image (expected .png)
+[2026-05-11 23:41:50] MISMATCH FOUND: test_evidence/image.png | Extension: .png | Detected as: SQLite Database (expected .db)
+[2026-05-11 23:41:50] --- Scan Summary ---
+[2026-05-11 23:41:50] Files scanned: 9
+[2026-05-11 23:41:50] Mismatches flagged: 5
+[2026-05-11 23:41:50] --- FileHunter Session End!! ---
+

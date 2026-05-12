@@ -1,0 +1,63 @@
+Project idea:
+"File Hunter" program
+
+What it does:
+- given a folder (example: disk image mount, evidence directory, etc)
+- scall all ffiles for extension OR signature mismatches
+- produce a forensic report
+
+We are basically doing:
+- trying to find files wehre someone deliberately renamed them to hide them
+- similar situation seen from Lab 2 (...)
+
+Interface:
+keep it simple!
+- CLI (Command line interface, terminal run)
+
+--------------------------------------------------
+
+Steps to start writing our program:
+
+Plan out how we would build the program:
+    - C++
+    - CLI tool
+
+want to:
+    - scan a solder
+    - detect extension/"magic byte" mismatches
+    - flag suspicious files
+
+Steps:
+    - make a log (program must produce a log file) recording...
+        - who ran it
+        - when was run
+        - what it found
+
+    - testing time!
+        - create a test folder containing...
+            - some normal files
+            - some deliberately renamed ones
+        (this will show that we are testing with expected inputs and getting expected outputs)
+        - debug as needed!!
+
+When done:
+    - zip source code into Github package
+    - create README explaining main features, etc.
+
+----------------------------------------------------
+
+Preparing Presentation (Demo + Explanation of Program)
+
+Need to:
+    - demo live
+    - explain what does
+
+    - explain design
+        - in this case:
+            - how "magic bytes" work
+            - why this matters in forensics work
+
+    - explain why we'd use it in a real investigation
+
+    - extra dinosaur part?????
+
